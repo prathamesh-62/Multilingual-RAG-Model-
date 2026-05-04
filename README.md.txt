@@ -29,8 +29,7 @@ Streamlit UI
 
 How to Run
 git clone https://github.com/YOUR_USERNAME/Multilingual-RAG-Model.git
-cd legal-rag-chatbot
-
+cd Multilingual-RAG-Model
 pip install -r requirements.txt
 
 export HF_TOKEN=your_token_here   # Linux/Mac
