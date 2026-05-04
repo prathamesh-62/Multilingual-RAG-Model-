@@ -1,0 +1,324 @@
+/* Hide top right menu (3 dots) */
+#MainMenu {visibility: hidden;}
+
+/* Hide Deploy button */
+[data-testid="stDeployButton"] {display: none;}
+
+/* Hide footer */
+footer {visibility: hidden;}
+
+/* Main app background */
+[data-testid="stAppViewContainer"] {
+    background-color: #343541;
+}
+
+/* Sidebar background (correct container) */
+[data-testid="stSidebar"] {
+    background-color: #202123;
+}
+
+[data-testid="stSidebarContent"] {
+    background-color: #202123;
+    border-right: 1px solid #2a2b32;
+}
+
+//* Remove extra top spacing */
+.block-container {
+    padding-top: 1rem !important;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* Chat message bubbles */
+[data-testid="stChatMessage"] {
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+/* Center chat messages */
+.chat-wrapper {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+/* Make header transparent but keep it functional */
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* Active Chat Button (same style as New Chat) */
+[class*="st-key-active_"] button {
+    background-color: #10a37f !important;
+    color: white !important;
+    font-weight: 600;
+    border: none !important;
+    border-radius: 8px;
+}
+
+[class*="st-key-active_"] button:hover {
+    background-color: #0d8a6b !important;
+}
+
+/* Hide status widget */
+[data-testid="stStatusWidget"] {
+    display: none !important;
+}
+
+/* Remove top border line */
+[data-testid="stDecoration"] {
+    background: transparent !important;
+}
+
+/* Assistant bubble */
+[data-testid="chat-message-assistant"] {
+    background-color: #444654;
+    border-radius: 14px;
+}
+
+/* User bubble */
+[data-testid="chat-message-user"] {
+    background-color: #2b2c2f;
+    border-radius: 14px;
+}
+/* Buttons */
+.stButton button {
+    border-radius: 8px;
+    background-color: #2a2b32;
+    color: #ececf1;
+    border: 1px solid #3f4045;
+}
+
+.stButton button:hover {
+    background-color: #3a3b40;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background-color: #2a2b32;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Chat Input Box */
+textarea {
+    border-radius: 12px !important;
+}
+
+/* Scrollable Chat Container */
+.chat-container {
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Smooth scroll */
+.chat-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+    background-color: #555;
+    border-radius: 3px;
+}
+
+[data-testid="stStatusWidget"] {display: none;}
+
+/* Chat message spacing */
+[data-testid="stChatMessage"] {
+    margin-bottom: 16px;
+}
+
+/* Slight softer bubbles */
+[data-testid="chat-message-user"] {
+    background-color: #444654;
+    border-radius: 14px;
+}
+
+[data-testid="chat-message-assistant"] {
+    background-color: #3e3f4b;
+    border-radius: 14px;
+}
+
+/* Top bar buttons consistent height */
+div[data-testid="column"] .stButton > button {
+    height: 42px;
+}
+
+.st-key-new_chat_button button {
+    background-color: #10a37f !important;
+    color: white !important;
+    font-weight: 600;
+    border: none !important;
+    border-radius: 8px;
+}
+
+.st-key-new_chat_button button:hover {
+    background-color: #0d8a6b !important;
+}
+
+/* ACTIVE CHAT - Light Green */
+[class*="st-key-active_chat_"] button {
+    background-color: #34d399 !important;  /* light green */
+    color: #0f172a !important;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none !important;
+}
+
+[class*="st-key-active_chat_"] button:hover {
+    background-color: #2bbf85 !important;
+}
+
+
+/* INACTIVE CHAT - Softer Light Green */
+[class*="st-key-inactive_chat_"] button {
+    background-color: #bbf7d0 !important;  /* very soft green */
+    color: #065f46 !important;
+    border-radius: 8px;
+    border: none !important;
+}
+
+[class*="st-key-inactive_chat_"] button:hover {
+    background-color: #a7f3c4 !important;
+}
+
+[class*="st-key-active_chat_"] button,
+[class*="st-key-inactive_chat_"] button {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Remove extra top padding globally */
+.block-container {
+    padding-top: 0.5rem !important;
+}
+
+/* Remove spacing after uploader */
+[data-testid="stFileUploader"] {
+    margin-bottom: 10px !important;
+}
+
+/* Remove margin before chat wrapper */
+.chat-wrapper {
+    margin-top: 0 !important;
+}
+
+/* ===== Bottom Background Strip ===== */
+
+/* Target the fixed bottom chat container */
+div[data-testid="stChatInputContainer"] {
+    background-color: #343541 !important;
+}
+
+/* Remove any inner wrapper shading */
+div[data-testid="stChatInputContainer"] > div {
+    background-color: #343541 !important;
+}
+
+/* Make the whole bottom block match main background */
+div[data-testid="stBottomBlockContainer"] {
+    background-color: #343541 !important;
+}
+
+/* Keep only textarea with inner color */
+[data-testid="stChatInput"] textarea {
+    background-color: #444654 !important;
+    border: 1px solid #3f4045 !important;
+    color: #ececf1 !important;
+    border-radius: 12px !important;
+}
+
+/* ===== HARD FIX: Remove 2-tone bottom panel ===== */
+
+/* Force bottom container full background */
+div[data-testid="stBottomBlockContainer"] {
+    background-color: #343541 !important;
+}
+
+/* Remove inner dark wrapper */
+div[data-testid="stBottomBlockContainer"] > div {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Remove chat input internal panel */
+div[data-testid="stChatInputContainer"] > div {
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+/* Keep only textarea styled */
+[data-testid="stChatInput"] textarea {
+    background-color: #444654 !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    border-radius: 14px !important;
+}
+
+/* ===== ABSOLUTE FLAT CHAT INPUT FIX ===== */
+
+/* Remove ALL background layers inside bottom container */
+div[data-testid="stBottomBlockContainer"] * {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Restore main background */
+div[data-testid="stBottomBlockContainer"] {
+    background-color: #343541 !important;
+}
+
+/* Style only the textarea */
+[data-testid="stChatInput"] textarea {
+    background-color: #444654 !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    border-radius: 14px !important;
+    color: #ececf1 !important;
+}
+
+/* ===== Darker + Taller Chat Input ===== */
+
+[data-testid="stChatInput"] textarea {
+    background-color: #1e1f26 !important;   /* darker than before */
+    color: #ececf1 !important;
+
+    min-height: 50px !important;           /* increase height */
+    padding: 14px 18px !important;         /* more breathing space */
+
+    border-radius: 18px !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    font-size: 15px !important;
+}
+
+/* Darker send button */
+[data-testid="stChatInput"] button {
+    background-color: #1e1f26 !important;
+    border: none !important;
+}
+
+/* Slight hover effect */
+[data-testid="stChatInput"] button:hover {
+    background-color: #3a3d4a !important;
+}
+
+/* Hide 3-dot menu */
+#MainMenu {visibility: hidden;}
+
+/* Hide deploy button */
+div[data-testid="stAppDeployButton"] {
+    display: none !important;
+}
+
+/* Hide status widget */
+[data-testid="stStatusWidget"] {display: none !important;}

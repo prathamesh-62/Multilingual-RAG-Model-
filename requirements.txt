@@ -1,0 +1,13 @@
+streamlit
+sentence-transformers
+faiss-cpu
+rank-bm25
+langchain
+langdetect
+pytesseract
+pymupdf
+indic-nlp-library
+huggingface-hub
+opencv-python
+numpy
+Pillow
