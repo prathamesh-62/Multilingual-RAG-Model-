@@ -28,7 +28,7 @@ HuggingFace Inference API (LLaMA 3)
 Streamlit UI
 
 How to Run
-git clone https://github.com/YOUR_USERNAME/Multilingual-RAG-Model .git
+git clone https://github.com/YOUR_USERNAME/Multilingual-RAG-Model.git
 cd legal-rag-chatbot
 
 pip install -r requirements.txt
